@@ -7,7 +7,13 @@ For related information and data, see also:
 * [Breseq Pipeline Site](https://github.com/barricklab/breseq)
 * [GenomeDiff file description](http://barricklab.org/twiki/pub/Lab/ToolsBacterialGenomeResequencing/documentation/gd_format.html)
 
-# Contents
+# Web Interface
+
+If you would like to browse mutations in specific strains or genes, there is an **experimental version** of an interactive interface to the LTEE genomics data here: http://barricklab.org/shiny/LTEE-Ecoli/
+
+# Repository Contents
+
+To get started with using these data files for an analysis, download a [release version of the repository](https://github.com/barricklab/LTEE-Ecoli/releases).
 
 ## LTEE-clone-curated
 
@@ -31,7 +37,7 @@ Scripts used for performing curation and generating summary output files.
 
 # Examples of using these files
 
-**Important:** Install a version of *breseq* that is compatible with the version of the LTEE-Ecoli files that you are using (as specified on the downloads page) AND run these commands from the main `LTEE-Ecoli` path.
+**Important:** Install a version of *breseq* that is compatible with the version of the LTEE-Ecoli files that you are using (as specified for the [release](https://github.com/barricklab/LTEE-Ecoli/releases) that you downloaded) AND run these commands from the main `LTEE-Ecoli` path.
 
 ## Generate summary output
 
@@ -40,7 +46,6 @@ This command generates files giving counts of different mutations, phylogenetic 
 ```bash
 bash bin/summary.sh
 ```
-
 
 ## Generate a FASTA file of a specific evolved genome
 
