@@ -42,14 +42,14 @@ bash bin/summary.sh
 ```
 
 
-## Generate a FASTA file of a specific evolved strain
+## Generate a FASTA file of a specific evolved genome
 
 ```bash
 mkdir -p fasta
 gdtools APPLY -f FASTA -r reference/REL606.gbk -o fasta/Ara-1_20000gen_8593A.fna LTEE-clone-curated/Ara-1_20000gen_8593A.gd
 ```
 
-## Generate a FASTA file of all LTEE strains
+## Generate a FASTA file of all LTEE genomes
 ```bash
 mkdir -p fasta
 cd LTEE-clone-curated; batch_run.pl -0 "gdtools APPLY -f FASTA -r ../reference/REL606.gbk -o ../fasta/#e.fna #d"
