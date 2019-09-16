@@ -9,7 +9,7 @@ For related information and data, see also:
 
 # Web Interface
 
-If you would like to browse mutations in specific strains or genes, there is an **experimental version** of an interactive interface to the LTEE genomics data here: http://barricklab.org/shiny/LTEE-Ecoli/
+If you would like to browse mutations in specific strains or genes on the web, there is an interactive interface to the LTEE genomics data here: http://barricklab.org/shiny/LTEE-Ecoli/
 
 # Repository Contents
 
