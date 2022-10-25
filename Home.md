@@ -57,7 +57,7 @@ gdtools APPLY -f FASTA -r reference/REL606.gbk -o fasta/Ara-1_20000gen_8593A.fna
 ## Generate a FASTA file of all LTEE genomes
 ```bash
 mkdir -p fasta
-cd LTEE-clone-curated; batch_run.pl -0 "gdtools APPLY -f FASTA -r ../reference/REL606.gbk -o ../fasta/#e.fna #d"
+cd LTEE-clone-curated; ../bin/batch_run.pl -0 "gdtools APPLY -f FASTA -r ../reference/REL606.gbk -o ../fasta/#e.fna #d"
 ```
 
 
